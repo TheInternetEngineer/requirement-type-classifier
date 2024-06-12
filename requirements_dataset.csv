@@ -1,0 +1,401 @@
+Gereksinim,Gereksinim Tipi,Yazar
+kullanıcı TC kimlik veya yabancı kimlik numarasıyla giriş yapabilmelidir ,Fonksiyonel,İnsan
+kullanıcı bakiyesi ana ekranda görebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı başka kullanıcılerin, TCsi, emailleri, ibani veya adresini kullanarak para gönderebilmelidir",Fonksiyonel,İnsan
+"Yeni kullanıcı, eDevlet hesabıyla ya da email adresini kullanarak ve yeni şifre oluşturarak kayıt olabilmelidir",Fonksiyonel,İnsan
+Kullanıcı western union dan para gönderip teslim alabilmelidi,Fonksiyonel,İnsan
+Kullanıcı ana ekranda yaptığı son on işlemleri görebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı var olan hesaplara bir menü butonuna tıklayarak ulaşabilmeli, yeni hesap bir artı butonuna basarak oluşturabilmelidir ",Fonksiyonel,İnsan
+Kullanıcı hesaba özel bir barkod kullanarak iban bilgilerini paylaşabilmelidir,Fonksiyonel,İnsan
+"Uygulamanın iki modu olmalıdır. Biri gündüz, bir gece modudur. Kullanıcı bir buton basarak bu iki modun arasında şeçebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı anlık kur görebilir, üç farklı döviz çeşidi satın alıp satabilmelidir. Bunlar USD, EUR, GBP",Fonksiyonel,İnsan
+"Kullanıcıların hesap bilgilerini görüntüleme: Hesap bakiyeleri, özetler, kart bilgileri ve diğer finansal detaylar görüntülenebilir olmalıdır.",Fonksiyonel,ChatGPT
+"Para transferi yapabilme: Kullanıcılar, başka hesaplara para transferi yapabilmeli ve transfer detaylarını belirleyebilmelidir.",Fonksiyonel,ChatGPT
+"Fatura ödemelerini gerçekleştirebilme: Kullanıcılar, fatura ödemeleri için gerekli bilgileri girerek ödeme yapabilmelidir.",Fonksiyonel,ChatGPT
+"Banka kartı ve kredi kartı işlemlerini yönetebilme: Kart limitleri, harcama detayları, kart iptal ve yenileme işlemleri yönetilebilmelidir.",Fonksiyonel,ChatGPT
+Kullanıcıların hesap bakiyelerini görüntüleme ve güncelleme: Hesap bakiyeleri anlık olarak görüntülenebilmeli ve güncellenebilmelidir.,Fonksiyonel,ChatGPT
+"ATM ve şube bilgilerine erişim: Yakındaki ATM ve şubelerin konumları, çalışma saatleri ve iletişim bilgileri görüntülenebilmelidir.",Fonksiyonel,ChatGPT
+"Kredi başvurusu yapabilme ve takip edebilme: Kredi başvurusu yapılabilir, süreç takip edilebilir ve başvurularla ilgili bilgilere erişilebilir olmalıdır.",Fonksiyonel,ChatGPT
+E-fatura ve e-arşiv hizmetlerine erişim: E-fatura ve e-arşiv hizmetlerine erişilebilmeli ve ilgili işlemler gerçekleştirilebilmelidir.,Fonksiyonel,ChatGPT
+İşlem geçmişini görüntüleme: Geçmiş finansal işlemler detaylı olarak görüntülenebilmelidir.,Fonksiyonel,ChatGPT
+Mobil ödeme ve QR kod ile ödeme yapabilme: Mobil ödeme uygulamaları kullanılarak veya QR kod ile ödeme yapılabilme olanağı sağlanmalıdır.,Fonksiyonel,ChatGPT
+Para gönderme işlemi anlık olmalıdır,Fonksiyonel olmayan,İnsan
+Para göndermek için kullanıcıların birkaç seçenekleri olmalıdır,Fonksiyonel olmayan,İnsan
+Kullanıcının bilgileri her zaman gevende kalmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın açılması 2 saniye geçmemelidir,Fonksiyonel olmayan,İnsan
+Uygulama android ve İOS sistemlerinde sıkıntısız çalışmalıdır,Fonksiyonel olmayan,İnsan
+Kullanıcı tarafından uygulamada yapılan tüm değişlikleri ve işlemleri de websiteden aıkıntısız ulaşlılabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama 7 24 ulaşılabilmelidir,Fonksiyonel olmayan,İnsan
+"Kullanıcılar istediği saat'te, geç olsa bile para gönderim ve döviz al sat yapabilmelidir",Fonksiyonel olmayan,İnsan
+"kullanıcılar giriş yaparken bir hatta yapalarsa, başarılı bir giriş yapıldığında en son hatalı girişin tarihi ve saatı söylenebilmelidir",Fonksiyonel olmayan,İnsan
+Uygulama sadece banka olduğu ülkelerde ulaşılabilmelidir,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verileri güvenli bir şekilde saklanmalı ve iletişim SSL/TLS gibi güvenli protokollerle şifrelenmelidir.,Fonksiyonel olmayan,ChatGPT
+Performans: Hızlı yükleme süreleri ve düşük gecikme süreleri sağlanmalıdır.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüz sunulmalı ve kolayca erişilebilir olmalıdır.,Fonksiyonel olmayan,ChatGPT
+"Taşınabilirlik: Farklı platformlarda (iOS, Android) sorunsuz çalışabilmelidir.",Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Farklı internet tarayıcıları ve işletim sistemleriyle uyumlu olmalıdır.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Kolayca test edilebilir olmalı ve hata ayıklama süreci kolay olmalıdır.,Fonksiyonel olmayan,ChatGPT
+Bakım: Kolayca güncellenebilir ve bakım yapılabilir olmalıdır.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanımı ve geliştirme süreci hakkında detaylı dokümantasyon sağlanmalıdır.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Veriler düzenli olarak yedeklenmeli ve güvenli bir şekilde saklanmalıdır.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olmalıdır.,Fonksiyonel olmayan,ChatGPT
+Kullanıcı çok satılan ürünlerini kategoriye göre ayırabilir,Fonksiyonel,İnsan
+"Kullanıcı, kullanıcı adı ve şifreyi kullanarak giriş yapabilmelidir",Fonksiyonel,İnsan
+Kullanıcı istediği ürünü sepete ekleyebilmelidir,Fonksiyonel,İnsan
+"Yeni kullanıcı, bir formu doldurarak uygulamanın yeni bir uyesi olabilmelidir",Fonksiyonel,İnsan
+Kullanıcı hatalı giriş yaptığıında bir uyarı alabilmeli ve yeniden giriş yapma şansı verilmelidir,Fonksiyonel,İnsan
+Kullanıcı ilgilendiği ürün kategoriyi seçebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı, ürünü detaylı incelemek için ürünün fotoğrafları, açıklaması, fiyatı ve kullanıcı yorumları gibi bilgileri görebilmelidir ",Fonksiyonel,İnsan
+Kullanıcı birden fazla ürünü sepete ekleyebilimelidir,Fonksiyonel,İnsan
+"Kullanıcı sepeti onaylamak üzeyken, sepet butona basarak, sepetinde olan tüm ürünleri görebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı sepeteyken, ürün ekle çıkar yapabilmelidir",Fonksiyonel,İnsan
+Kullanıcı hesabı oluşturma: Kullanıcıların hesap oluşturması ve yönetmesi.,Fonksiyonel,ChatGPT
+Ürünleri listeleyebilme: Yöneticilerin ürünleri ekleyebilmesi ve düzenleyebilmesi.,Fonksiyonel,ChatGPT
+Arama ve filtreleme: Kullanıcıların ürünleri arama ve filtreleme seçeneklerine sahip olması.,Fonksiyonel,ChatGPT
+Alışveriş sepeti: Kullanıcıların seçtikleri ürünleri sepete ekleyebilmesi ve sipariş verebilmesi.,Fonksiyonel,ChatGPT
+Ödeme işlemleri: Kullanıcıların güvenli bir şekilde ödeme yapabilmesi için uygun ödeme yöntemlerinin sunulması.,Fonksiyonel,ChatGPT
+Sipariş takibi: Kullanıcıların siparişlerini takip edebilmesi ve sipariş durumunu görüntüleyebilmesi.,Fonksiyonel,ChatGPT
+İade ve değişim işlemleri: Kullanıcıların ürün iade ve değişim taleplerini yönetebilmesi.,Fonksiyonel,ChatGPT
+İndirim ve promosyonlar: Yöneticilerin indirim ve promosyon kodları oluşturabilmesi ve yönetebilmesi.,Fonksiyonel,ChatGPT
+Ürün incelemeleri ve değerlendirmeleri: Kullanıcıların ürünleri değerlendirebilmesi ve yorum yapabilmesi.,Fonksiyonel,ChatGPT
+Müşteri hizmetleri: Kullanıcıların sorularını yanıtlayacak bir müşteri hizmetleri desteği sağlanması.,Fonksiyonel,ChatGPT
+Kullanıcı bilgileri ver sistem bilgileri güçlü ve esnek bir veritabanı üzefinde saklanmalıdır,Fonksiyonel olmayan,İnsan
+Sistem aynı anda 2000'den fazla kullanıcı alabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama Apple ve android cihazlarda sıkıntısız çalısmalidir.,Fonksiyonel olmayan,İnsan
+"Kullanıcı bilgileri her zaman güvende kalması adına, güvenli bir veriban içine saklanmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcı kolay bir şekilde ödeme yapabilmelidir,Fonksiyonel olmayan,İnsan
+Kullanıcının ödeme yaptığında iki aşamalı kontrollu ve mobil kodu yoluyla doğrulanmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama 2 saniye içinde tamamen yüklenmelidir,Fonksiyonel olmayan,İnsan
+"Kullanıcının işi bitiğinde, yaptığı işlemler ile ilgili bir hatıra kalması adına, ugulama çerezler kullanmalıdır",Fonksiyonel olmayan,İnsan
+Uygullama kullanım hataları cözebilmek için ve kullanıcı sıkıntılarını çözebilmek için uygun bir dokümantasyon sunulmalıdır.,Fonksiyonel olmayan,İnsan
+Uygulama kalay bir şekilde gündellenebilmelidir. Güncellemeler kullanıcıya her zaman daha iyi bir denetim sunmak amacıyla yapılmalıdır. ,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için SSL/TLS gibi güvenli protokollerin kullanılması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı yanıt vermesi ve yüksek performans göstermesi.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolay kullanılabilirlik sağlanması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlar ve tarayıcılar arasında uyumlu çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Farklı işletim sistemleri ve tarayıcılarla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Verilerin düzenli olarak yedeklenmesi ve güvenli bir şekilde saklanması.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayabilecek şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Kullanıcı e-posta adresini ve şifresini kullanarak giriş yapabilmelidir,Fonksiyonel,İnsan
+Kullanıcı bir butona basarak yeni proje oluşturabilmelidir,Fonksiyonel,İnsan
+Yeni kullanıcılar üye olmak adına kişisel bilgilerini kullanarak bir formu doldurup yeni üye olabilmelidir,Fonksiyonel,İnsan
+"Kullancı, bir proje oluşturmak için proje adı, açıklaması, başlangıç ve bitiş tarihleri gibi bilgileri girmelidir",Fonksiyonel,İnsan
+"Kullanıcı bir proje oluştururken, projeye katılacak kişilerin e-posta adreslerini kullarak onları eklemelidir",Fonksiyonel,İnsan
+Kullanıcı bir arayüzü kullanarak proje aşamalarını takip edebilmelidir,Fonksiyonel,İnsan
+"Uygulamanın proje sayfasında, proje takvimi, görev listesi, dosyalar ve iletişim araçları gibi özellikler bulunmalıdır",Fonksiyonel,İnsan
+Kullanıcı proje hakında istediği rapor oluşturabilmelidir,Fonksiyonel,İnsan
+Proje üyeleri projede bir ilerleme yaptığında her aşamada yaptığı güncelemeleri ekleyebilmelidir,Fonksiyonel,İnsan
+Proje yönetici anlık bir şekilde tüm güncellemeler görür tün üyelerle iletişim kurabilmelidir,Fonksiyonel,İnsan
+Proje oluşturma ve yönetme: Kullanıcıların yeni projeler oluşturabilmesi ve mevcut projeleri yönetebilmesi.,Fonksiyonel,ChatGPT
+Görev atama ve takip: Proje içindeki görevleri belirleyerek ekip üyelerine atama ve görevlerin durumunu takip etme.,Fonksiyonel,ChatGPT
+Zaman çizelgesi oluşturma: Projenin zaman çizelgesini oluşturma ve güncelleme.,Fonksiyonel,ChatGPT
+"Kaynak yönetimi: Proje için gereken kaynakları (insan, malzeme, bütçe vb.) yönetme.",Fonksiyonel,ChatGPT
+İlerleme raporları: Projenin ilerlemesini gösteren raporlar oluşturma ve paylaşma.,Fonksiyonel,ChatGPT
+Dosya ve belge paylaşımı: Proje dosyalarını ve belgelerini saklama ve ekip üyeleriyle paylaşma.,Fonksiyonel,ChatGPT
+"Risk yönetimi: Projenin karşılaşabileceği riskleri tanımlama, analiz etme ve yönetme.",Fonksiyonel,ChatGPT
+"İletişim ve işbirliği araçları: Ekip üyeleri arasındaki iletişimi ve işbirliğini kolaylaştıran araçlar sağlama (mesajlaşma, video konferans, not alma vb.).",Fonksiyonel,ChatGPT
+Proje takvimi ve hatırlatıcılar: Projenin önemli tarihlerini takip etmek için takvim ve hatırlatıcılar sağlama.,Fonksiyonel,ChatGPT
+Performans değerlendirme: Proje ve ekip performansını değerlendirme ve iyileştirme adımları belirleme.,Fonksiyonel,ChatGPT
+Uygulama hem Apple’da hem Android’ta sıkıntısız çalısır. ,Fonksiyonel olmayan,İnsan
+Uygulama her anda ulaşılabilir ve projenin tüm detayları 2 saniyede ekrana basılmalıdır,Fonksiyonel olmayan,İnsan
+Kullanıcı ve proje bilgileri esnek ve tüm aşamaları kaldırabilecek bir veritabanı üzerinde saklanmalıdır,Fonksiyonel olmayan,İnsan
+Proje yönetici ve diğer üyeleri kolay bir şekilde iletişim kurabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama proje purusuz bir şekilde devam etmesi için olabildiğince hızlı çalışmalıdır,Fonksiyonel olmayan,İnsan
+Kullanıcılara destek olacacak yeterince dokümantasyon olmalıdır,Fonksiyonel olmayan,İnsan
+Programa yapılan güncelemeler iyice kontrol edebilmesi gerekirken eski versyonlara uyumlu olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama piyasada var olan tüm işletim sistemlerinde sıkıntısız çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü kullanıcıya dost olmalıdır. Olabildiğince var olan seçenekler aza indirilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama aynı anda en az bin beş yüz kullanıcıyı kaldırabilmesi gerekmektedir,Fonksiyonel olmayan,İnsan
+Güvenlik: Proje verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve verimli çalışması için yeterli performansın sağlanması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve platformlarda sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Farklı işletim sistemleri ve tarayıcılarla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Verilerin düzenli olarak yedeklenmesi ve güvenli bir şekilde saklanması.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Kullanıcılar hesap olusturmadan istediği yere yol tarifine ulaşabilmelidir,Fonksiyonel,İnsan
+Kullanıcı giriş yapmak için e-posta adresi veya telefon numarası ile bir şifre istenmelidir,Fonksiyonel,İnsan
+Kullanıcı kendi olduğu kunum yada istediği başka bir başlangiç konumu belirlemelidir,Fonksiyonel,İnsan
+Kullanıcının konumu otomatik olarak uygulama tarafından bulunabilmelidir,Fonksiyonel,İnsan
+Kullanıcı gitmek istediği konumu girebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı gitmek istediği konumu girerken, yardımcı ipucular uygulama tarafından yaratılmalıdır",Fonksiyonel,İnsan
+"Uygulama, en hızlı veya en kısa rota seçeneklerini sunar, kullanıcının tercihine göre rotayı hesaplanmalıdır",Fonksiyonel,İnsan
+"Navigasyon başladığında, uygulama kullanıcıyı yönlendirmeye başlamalı ve kullanıcının rotayı takip etmesine yardımcı olmalıdır",Fonksiyonel,İnsan
+Uygulama yolculuğun her önemli aşamasinda kullanıcıya bir uyara vermelidir,Fonksiyonel,İnsan
+"Kullanıcı varış noktasına gelir gelmez, uygulama bir sesli yanda görselli bir uyarı vermelidir",Fonksiyonel,İnsan
+Harita ve Yol Tarifi: Kullanıcılara hedeflerine en uygun rota ve yol tarifi sağlama.,Fonksiyonel,ChatGPT
+Gerçek Zamanlı Trafik Bilgisi: Kullanıcılara anlık trafik durumu bilgilerini sunma ve alternatif rotalar önerme.,Fonksiyonel,ChatGPT
+Favori Yerler ve Geçmiş: Kullanıcıların sık kullandıkları ve kaydetmek istedikleri yerleri favorilere ekleyebilme ve geçmişlerini görüntüleyebilme.,Fonksiyonel,ChatGPT
+Sesli Yönlendirme: Kullanıcılara sesli komutlarla yönlendirme sağlama.,Fonksiyonel,ChatGPT
+Otobüs ve Tren Tarifeleri: Toplu taşıma kullanıcıları için otobüs ve tren tarifelerini gösterme.,Fonksiyonel,ChatGPT
+Araç ve Yaya Modu: Kullanıcılara araç veya yaya olarak seyahat etme seçenekleri sunma.,Fonksiyonel,ChatGPT
+"Harita Görünümü: Kullanıcılara standart, uydu ve uydu-harita karışımı gibi farklı harita görünümleri sunma.",Fonksiyonel,ChatGPT
+Harita Navigasyonu Paylaşma: Kullanıcıların rota bilgilerini başkalarıyla paylaşabilme.,Fonksiyonel,ChatGPT
+Harita Güncellemeleri: Harita verilerini düzenli olarak güncelleme ve kullanıcıları bilgilendirme.,Fonksiyonel,ChatGPT
+"Acil Durum Hizmetleri: Kullanıcılara acil durumda yakındaki hastaneler, polis karakolları ve itfaiye istasyonları gibi yerleri gösterme.",Fonksiyonel,ChatGPT
+Uygulama satelitlere ulaşabilmelidir,Fonksiyonel olmayan,İnsan
+Kullanıcı ve rota bilgileri esnek ve güçlü bir veritabanı üzerinde saklanmalıdır.,Fonksiyonel olmayan,İnsan
+Uygulama güncel verilere ulaşım sağlamalıdır,Fonksiyonel olmayan,İnsan
+"Uygulama, kullanıcı yanlış bir konuma göndermemek adına, kendisini hızlı bir şekilde güncelenmelidir. ",Fonksiyonel olmayan,İnsan
+Uygulama tüm mobil cihazların işletim sistemlerinde çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama bir web uygulama olarak google chrome gibi tarayıcılarda çalışabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü piyasada bulunan bir şirketkerin arayüzlerine kadar kullanıcıya dost olmalıdır,Fonksiyonel olmayan,İnsan
+Kullanıcı tüm sıkıntılara karşı kolaylıkla yardım dokumantasyona ulaşabilmelidir,Fonksiyonel olmayan,İnsan
+"Kullancıcılar, uygulamayı gece ve gündüz kullanabilmesi için arayüzün gece be gündüz modu olmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcının kunumu her saniyede güncellenmelidir,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için gerekli güvenlik önlemlerini almak.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve verimli çalışması için yeterli performansın sağlanması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve platformlarda sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Farklı işletim sistemleri ve tarayıcılarla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Verilerin düzenli olarak yedeklenmesi ve güvenli bir şekilde saklanması.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Kullanıcı e-posta adresi ve şifresini girerek girşiş yapabilmelidir,Fonksiyonel,İnsan
+Kullanıcı seviyesine göre ders seçebilmelidir,Fonksiyonel,İnsan
+Yeni kullanıcılar üye olmak adına kişisel bilgilerini kullanarak bir formu doldurup yeni üye olabilmelidir,Fonksiyonel,İnsan
+"Kullanıcı giriş yaptığında eğer hatalı bir girişi yaparsa, bir uyarı alıp yeni bir giriş yapabilmelidir",Fonksiyonel,İnsan
+"Kullanıcı dersin içeğini hem video olarak, hem de yazı olarak takip edebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı bir dersi tamamladığında, bir sınav ya da quizden geçmelidir",Fonksiyonel,İnsan
+"Kullanıcı, İngilizce öğrenme platformunda ayrıca etkileşimli dil pratikleri yapabilmelidir",Fonksiyonel,İnsan
+kullanıcının hangi dersi takip ettiği ve derste ne kadar ilerlediğini her anda ana ekranda görebilmelidir,Fonksiyonel,İnsan
+Kullanıcı isteğine bağlı dezenlenen canlı derslere ulaşıp katılabilmelidir,Fonksiyonel,İnsan
+"Kullanıcı, sınavı tamamladıktan sonra, uygulama kullanıcıya bir geri bildirim verir ve başarısını değerlendirmelidir.",Fonksiyonel,İnsan
+Kullanıcı Profili Oluşturma: Kullanıcıların hesap oluşturarak kişisel profillerini yönetebilmesi.,Fonksiyonel,ChatGPT
+Dil Eğitimi Modülleri: Kullanıcıların dil öğrenme seviyelerine göre çeşitli dil eğitim modülleri seçebilmesi.,Fonksiyonel,ChatGPT
+Kelime ve İfade Egzersizleri: Kullanıcıların kelime dağarcığını genişletmek için kelime ve ifade egzersizleri yapabilmesi.,Fonksiyonel,ChatGPT
+Dinleme ve Konuşma Pratikleri: Kullanıcıların dinleme ve konuşma becerilerini geliştirmek için sesli ve yazılı pratikler yapabilmesi.,Fonksiyonel,ChatGPT
+Dilbilgisi Egzersizleri: Kullanıcıların dilbilgisi kurallarını öğrenmek ve pekiştirmek için interaktif egzersizler yapabilmesi.,Fonksiyonel,ChatGPT
+Sınavlar ve Değerlendirme: Kullanıcıların dil seviyelerini ölçmek için düzenli sınavlar yapabilmesi ve performanslarını değerlendirebilmesi.,Fonksiyonel,ChatGPT
+İlerleme İzleme: Kullanıcıların öğrenme ilerlemelerini takip edebilmesi ve başarılarını görebilmesi.,Fonksiyonel,ChatGPT
+Çevrimiçi Dil Tercümanı: Kullanıcıların hızlı bir şekilde kelimeleri veya cümleleri tercüme edebilmesi için çevrimiçi bir dil tercümanı sağlanması.,Fonksiyonel,ChatGPT
+Dil Öğrenme Topluluğu: Kullanıcıların diğer dil öğrenenlerle etkileşime geçebilmesi ve deneyimlerini paylaşabilmesi için bir topluluk platformu sağlanması.,Fonksiyonel,ChatGPT
+Ödüller ve Teşvikler: Kullanıcıların öğrenme motivasyonunu artırmak için ödüller ve teşvikler sunulması.,Fonksiyonel,ChatGPT
+Uygulama android ve İOS ta çalışmalıdır.,Fonksiyonel olmayan,İnsan
+Kullanıcı ve derslerin verileri esnek ve güçlü bir veritabanına saklanmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü kullanıcıya yakın olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama 7 24 kullanıcıların tarafından ulaşılabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama windows ve IOS gibi çeşitli işletim sistemlerde çalışmalıdır ,Fonksiyonel olmayan,İnsan
+Her ihtimale karşı veri güçlü ve birden fazla veritanlarında yedeklenmelidir,Fonksiyonel olmayan,İnsan
+Uyglama kollay bir şelilde güncellenebilmelidir,Fonksiyonel olmayan,İnsan
+"Yazılımcıllar isteyince yeni fonksiyonlar ekleyebilmesi için, uygulama iyi bir dokumantasyona sahip olmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcılara kolayca destek bulabilmesi için isteyince dokumantasyona ulaşabilmelidir,Fonksiyonel olmayan,İnsan
+"Platform kullanıcıların ilerlemesine gittikçe saklamalı, kullanıcı isteyince kolay bir şekilde bu verilere ulaşabilmelidir.",Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için gerekli güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve verimli çalışması için yeterli performansın sağlanması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve platformlarda sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Farklı işletim sistemleri ve tarayıcılarla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Verilerin düzenli olarak yedeklenmesi ve güvenli bir şekilde saklanması.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Kullanıcı e-posta ve şifresi gibi kişisel bilgilerini kullanarak giriş yapabilmelidir,Fonksiyonel,İnsan
+Kullanıcı isteğe bağlı giriş yapmadan işlem yapabilmelidir,Fonksiyonel,İnsan
+"Kullanıcı, kırpma, kırmızı göz düzeltme, parlaklık ve kontrast ayarı, renk tonu ve doygunluk ayarı, filtreler ve efektler gibi seçenekler arasında seçebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı, istediği düzenlemeleri yaptıktan sonra, fotoğrafı kaydedebilir veya sosyal medyada paylaşabilmelidir.",Fonksiyonel,İnsan
+"Kullanıcı ayrıca, fotoğraf düzenleme yazılımında diğer kullanıcıların paylaştığı fotoğrafları görüntüleyebilir, beğenebilmeli veya yorum yapabilmelidir",Fonksiyonel,İnsan
+kullanıcı düzenlemiş olduğu fotoğrafın bilgisayarında kaydedebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı birden fazla fotoğraf duzenleyebilir, bir fotoğrafta yaptığı düzenlemeleri kopyala yapıştır yapınca başka fotoğrafları otomatik olarak düzenleyebilmelidir",Fonksiyonel,İnsan
+Kullanıcı düzenlemis fotoğrafları online saklar estediği bilgisayar veya mobil cıhazdan ulaşabilmelidir,Fonksiyonel,İnsan
+Kullanıcı fotoğrafların arka planı otomatik olarak çıkarabilmelidir,Fonksiyonel,İnsan
+Uygulama yapay zekayı kullanarak fotorağraftaki elemanlarını kullanıcının istediği elemanlarla değiştirebilmelidir. ,Fonksiyonel,İnsan
+"Fotoğraf Düzenleme Aracı: Kullanıcıların fotoğraflarını düzenlemek için araçlar sağlanması (kırpma, döndürme, renk düzenleme, filtreler vb.).",Fonksiyonel,ChatGPT
+Katman Desteği: Kullanıcıların fotoğraflar üzerinde katmanlar oluşturarak daha karmaşık düzenlemeler yapabilmesi.,Fonksiyonel,ChatGPT
+Fırça ve Kalem Araçları: Kullanıcıların fotoğraflar üzerinde fırça ve kalem araçlarıyla çizim ve yazı eklemesi yapabilmesi.,Fonksiyonel,ChatGPT
+Seçim Aracı: Kullanıcıların belirli alanları seçerek düzenleme yapabilmesi için seçim araçları sağlanması.,Fonksiyonel,ChatGPT
+Efektler ve Filtreler: Kullanıcıların fotoğraflara efektler ve filtreler uygulayarak özelleştirmesi.,Fonksiyonel,ChatGPT
+Kullanıcı Arayüzü Özelleştirme: Kullanıcıların arayüzü kişiselleştirebilmesi ve tercihlerini kaydedebilmesi.,Fonksiyonel,ChatGPT
+RAW Format Desteği: Kullanıcıların RAW formatındaki fotoğrafları düzenleyebilmesi.,Fonksiyonel,ChatGPT
+Otomatik Düzeltme: Kullanıcıların fotoğraflarını otomatik olarak düzelten özelliklerin bulunması.,Fonksiyonel,ChatGPT
+Batch İşlemleri: Kullanıcıların toplu olarak fotoğrafları düzenleyebilmesi ve işlem yapabilmesi.,Fonksiyonel,ChatGPT
+Kaydetme ve Paylaşma: Kullanıcıların düzenledikleri fotoğrafları kaydedebilmesi ve sosyal medya platformlarıyla paylaşabilmesi.,Fonksiyonel,ChatGPT
+Uygulama fotoğraf kırpma ve boyutu değiştirmek gibi işlemlerinde hızlı olmalıdır. ,Fonksiyonel olmayan,İnsan
+Uygulamada fotoğraf paylaşım anlık olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü kullanıcının işi kollay bir şekilde yapabilmesi şeklinde tasarlanmalıdır,Fonksiyonel olmayan,İnsan
+"Kullanıcılar, uygulamayı nasıl kullanıldığını öğrenmesi için yeterince video ve yazılı dersler bulunabilmelidir",Fonksiyonel olmayan,İnsan
+"kullanıcıların yaptığı düzenlemeler hem local, hem de çevrimiçi saklanmalıdır",Fonksiyonel olmayan,İnsan
+"Kullanıcılerin verileri güçlü, güvenli ve esnek bir veritabanına saklanmalıdır",Fonksiyonel olmayan,İnsan
+Uygulama hem laptop hem de desktop üzerinde çalışmalıdır,Fonksiyonel olmayan,İnsan
+"Uygulama hem çevrim içi, hem de çevrimdışı çalışabilmelidir",Fonksiyonel olmayan,İnsan
+"Kullanıcılar kollar bir şekilde ulaşıp kullanabilsin diye, uygulamanın bir web versyonu olmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcılar takım olarak çalışabilmesi adına uygulamanın güçlü bir ağ altyapısı olmalıdır.,Fonksiyonel olmayan,İnsan
+Performans: Uygulamanın hızlı ve akıcı bir şekilde çalışması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Güvenlik: Kullanıcı verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlar ve işletim sistemleriyle uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Uygulamanın farklı fotoğraf formatları ve dosya tipleriyle uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Kullanıcıların düzenledikleri fotoğrafları güvenli bir şekilde yedekleyebilmesi.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Yenı kullanıcılar kişisel verilerini kullanarak üye kayıdı yapabilmelidir,Fonksiyonel,İnsan
+Var olan üyeleri e-posta adreslerini ve şefrelerini kullanarak giriş yapabilmelidir,Fonksiyonel,İnsan
+Kullanıcı hatalı giriş yapar yapmaz bir uyarı almalıdır,Fonksiyonel,İnsan
+"Kullanıcı arayüzü kullanarak, yeni gönderi oluşturabilmelidir",Fonksiyonel,İnsan
+Kullanıcı hangi sosyal medyada gönderini paylaşmak istediğini seçebilmelidir,Fonksiyonel,İnsan
+Kullanıcı aynı anda birden fazla sosyal medya platformu için gönderi oluşturabilmelidir,Fonksiyonel,İnsan
+"Gönderinin içeriği metin, fotoğraf veya video formatında olabilmelidir",Fonksiyonel,İnsan
+"Kullanıcı, gönderinin ne zaman yayınlanacağını belirleyebilir ve gerekirse birden fazla sosyal medya platformuna aynı anda gönderi yayınlama seçeneğini kullanabilmelidir",Fonksiyonel,İnsan
+"kullanıcı gönderiye etiketler, konum bilgisi ve diğer detaylar ekleyebilmelidir",Fonksiyonel,İnsan
+"Gönderiyi oluşturduktan sonra, uygulama gönderiyi programlanmış zamanında otomatik olarak yayınlamalıdır",Fonksiyonel,İnsan
+Gönderi Zamanlama: Kullanıcıların sosyal medya platformlarındaki gönderilerini ileri tarihler için planlayabilmesi.,Fonksiyonel,ChatGPT
+"Çoklu Platform Desteği: Kullanıcıların farklı sosyal medya platformlarındaki hesaplarını yönetebilmesi (Facebook, Twitter, Instagram vb.).",Fonksiyonel,ChatGPT
+"Gönderi İçeriği Oluşturma: Kullanıcıların gönderiler için metin, görsel ve video içerikleri oluşturabilmesi.",Fonksiyonel,ChatGPT
+Gönderi Takvimi: Kullanıcıların planlanmış ve yayınlanmış gönderilerini görebileceği bir takvim sunulması.,Fonksiyonel,ChatGPT
+İstatistikler ve Analizler: Kullanıcıların gönderi performanslarını izleyebilmesi için detaylı istatistikler ve analizler sunulması.,Fonksiyonel,ChatGPT
+Etiketleme ve Konum Ekleme: Kullanıcıların gönderilerine etiket ve konum ekleyebilmesi.,Fonksiyonel,ChatGPT
+İşbirliği ve İş Akışı: Kullanıcıların takım üyeleriyle işbirliği yapabilmesi ve gönderi iş akışını yönetebilmesi.,Fonksiyonel,ChatGPT
+Reklam Yönetimi: Kullanıcıların sosyal medya reklamlarını yönetebilmesi.,Fonksiyonel,ChatGPT
+İçerik Planlama: Kullanıcıların ilerleyen dönemlerde paylaşacakları içerikleri planlayabilmesi.,Fonksiyonel,ChatGPT
+Bildirimler ve Hatırlatıcılar: Kullanıcıların gönderi yayınlama zamanları ve etkinlikleri hakkında bildirim alabilmesi ve hatırlatıcılar kullanabilmesi.,Fonksiyonel,ChatGPT
+Uygulama aynı anda beş bin kullanıcı kabul edebilmelidir,Fonksiyonel olmayan,İnsan
+"Uygulama tam zamanında, gecikme olmada gönderiyi yayınlayabilmelidir",Fonksiyonel olmayan,İnsan
+Kullanıcı bilgileri ve eklediği sosyal medya bilgileri de güvenli bir veritabanına saklanmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama birden fazla işletim sistemde çalışabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama IOS ve Android gibi çeşitli sistemlerde sıkıntısız çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama aynı anda en az 200 gönderiyi saklayabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulmanınla sosyal medya bağlantı her zaman günde kalması lazım ve üçüncü bir kişi önemli verilere ulaşamayabilsin,Fonksiyonel olmayan,İnsan
+"Uygulama verimli kullanabilmesi içi, kullanıcı yeterince kaynağa ulaşabilmelidir",Fonksiyonel olmayan,İnsan
+"Karşısına çıkan sıkıntılarını çözebilmek için, kullanıcı kolay bir şekilde yardım dokümantasyona ulaşabilmelidir",Fonksiyonel olmayan,İnsan
+"Kullanıcılar verimli bir şekilde çalışabilmesi için, uygulama iyi bir şekilde düzenlemiş bir arayüzü sunmalıdır",Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve verimli çalışması için yeterli performansın sağlanması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlar ve işletim sistemleriyle uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Uygulamanın farklı sosyal medya platformlarıyla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar ve geliştiriciler için detaylı dökümantasyon sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Kullanıcıların planlanmış gönderilerini güvenli bir şekilde yedekleyebilmesi.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+Kullanıcı istediği şarkının akorlarına ulaşabilmelidir,Fonksiyonel,İnsan
+Kullanıcı kullanıcı adı ve şifresiyle kolayca giriş yapabilmelidir,Fonksiyonel,İnsan
+Uygullama gece ve gündüz kullanılabilsin diye gece ve gündüz modu olmalıdır,Fonksiyonel,İnsan
+"ygulama, seçilen şarkı, ton ve akort durumuna göre gitar akorlarını listemelidir",Fonksiyonel,İnsan
+"Kullanıcı akorun düzenlemesini (temel, barre akor vs.) görüntüleyebilmelidir",Fonksiyonel,İnsan
+Akorun nasıl çalınması gerektiğini gösteren bir görsel veya video da sağlanmalıdır,Fonksiyonel,İnsan
+Kullanıcı gitar akorları uygulamasında akorlar arasında geçiş yaparak akor ilerlemeleri oluşturabilmelidir,Fonksiyonel,İnsan
+Şarkılar için akor ilerlemeleri kaydedebilir veya favori akorlarını ve ilerlemelerini kaydedebilmelidir,Fonksiyonel,İnsan
+Uygulama akorlarla ilgili ipuçları ve teknik bilgiler sunmalıdır,Fonksiyonel,İnsan
+Uygulama gitar akorları çeşitli çalma teknikleri sunmalıdır,Fonksiyonel,İnsan
+Akor Dizilimleri: Kullanıcıların farklı akorların nasıl çalındığını gösteren dizilimleri görebilmesi.,Fonksiyonel,ChatGPT
+Akor Arama: Kullanıcıların belirli bir akoru bulmak için arama yapabilmesi.,Fonksiyonel,ChatGPT
+Akor Çalma: Kullanıcıların akorları çalabilmesi için interaktif bir arayüz sağlanması.,Fonksiyonel,ChatGPT
+Akor Değiştirme: Kullanıcıların akorların farklı pozisyonlarını görebilmesi ve değiştirebilmesi.,Fonksiyonel,ChatGPT
+Akor Öğrenme Modülü: Kullanıcıların yeni akorları öğrenmek için interaktif bir modül sunulması.,Fonksiyonel,ChatGPT
+Akor Kaydetme: Kullanıcıların favori akorlarını kaydedebilmesi.,Fonksiyonel,ChatGPT
+Şarkı Akorları: Kullanıcıların popüler şarkıların akorlarını görebilmesi.,Fonksiyonel,ChatGPT
+Metronom: Kullanıcıların ritim tutmak için metronom özelliğinin bulunması.,Fonksiyonel,ChatGPT
+Tuner: Kullanıcıların gitarlarını doğru şekilde akort etmeleri için tuner özelliğinin bulunması.,Fonksiyonel,ChatGPT
+Paylaşım: Kullanıcıların akorları başkalarıyla paylaşabilmesi.,Fonksiyonel,ChatGPT
+Veritabanı sistemi hızlı ve güvenilir veri erişimi sağlamalı ve uygulamanın gereksinimlerine göre ölçeklenebilir olmalıdır.,Fonksiyonel olmayan,İnsan
+"Kullanıcı ve akor verilerinin güvenliği ve erişilebilirliği için, güçlü bir veritabanı üzerinde saklanmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcı takip edebilsin diye uygulama yavaş moduna alınabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama çeşitli işletim sistemlerinde sıkıntısız çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulame kullanıcıya dost bir arayüzüne sahip olmalıdır,Fonksiyonel olmayan,İnsan
+"Uygulamanın nasıl kullanıldığını öğrenmesi için, kullanıcılar kolay bir şekilde dokumantasyona ulaşabilmelidir",Fonksiyonel olmayan,İnsan
+Uygulama hızlı ve akıcı bir şekilde çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama IOS ve Android'te sıkıntısız bir şekilde çalışmalıdır.,Fonksiyonel olmayan,İnsan
+Professionnel şarkıcılar ve yazılımcılar yeni şarkıları ekleyebilmesi için uygulamanın dost bir altyapısı olmalıdır,Fonksiyonel olmayan,İnsan
+kullanıcı bugleri çözebilmek için iyi bir dokümantasyona ulaşabilmelidir,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve akıcı bir şekilde çalışması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve işletim sistemlerinde sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Uygulamanın farklı gitar türleri ve akortlarıyla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar için detaylı kullanım kılavuzu sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Kullanıcıların kaydettikleri akorları ve tercihleri yedekleyebilmesi.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
+"Kullanıcı ""Yeni PCB Tasarla"" butonuna basarak, yeni PCB tasarımına başlayabilmelidir",Fonksiyonel,İnsan
+"Kullanıcı, Yeni PCB tasarlama ekranında PCB'nin boyutlarını ve katman sayısını belirleyebilmelidir",Fonksiyonel,İnsan
+"Uygulama, devre elemanlarını (dirençler, transistörler, entegre devreler vb.) eklemek için bir araç paneli sağlamalıdır",Fonksiyonel,İnsan
+"Kullanıcı, devre elemanlarını seçip, PCB üzerine yerleştirebilmelidir",Fonksiyonel,İnsan
+"Uygulama, devre elemanlarının doğru şekilde yerleştirilmesine yardımcı olmalıdır",Fonksiyonel,İnsan
+"Uygulama, elemanlar arasındaki bağlantıları otomatik olarak oluşturmalıdır",Fonksiyonel,İnsan
+"Kullanıcı, bağlantıları düzenleyip, gerekirse özel bağlantılar ekleyebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı, PCB tasarımını tamamladıktan sonra, uygulama tasarımı kontrol eder ve hata bulunursa kullanıcıya uyarı vermelıdır",Fonksiyonel,İnsan
+"Tasarımın doğru olduğunu onayladıktan sonra, kullanıcı PCB tasarımını dosya olarak kaydedebilir veya doğrudan üretim için bir PCB üretim dosyalarını dışa aktarabilmelidir",Fonksiyonel,İnsan
+"Uygulama, PCB tasarımı için malzeme listesi ve üretim dosyalarını oluşturabilmelidir",Fonksiyonel,İnsan
+Devre Şeması Tasarımı: Kullanıcıların devre şemalarını oluşturabilmeleri için araçlar sağlanması.,Fonksiyonel,ChatGPT
+Bileşen Yerleştirme: Kullanıcıların bileşenleri devre kartı üzerinde yerleştirebilmeleri için araçlar sağlanması.,Fonksiyonel,ChatGPT
+Bağlantılar ve Yollar: Kullanıcıların bileşenler arasında bağlantılar ve yollar oluşturabilmeleri için araçlar sağlanması.,Fonksiyonel,ChatGPT
+Gerber Dosyası Üretimi: Kullanıcıların tasarladıkları devre kartının üretim için gereken Gerber dosyalarını oluşturabilmeleri.,Fonksiyonel,ChatGPT
+3D İzleme: Kullanıcıların tasarladıkları devre kartını 3 boyutlu olarak izleyebilmeleri.,Fonksiyonel,ChatGPT
+Bileşen Kütüphanesi: Kullanıcıların standart bileşenleri içeren bir kütüphane kullanabilmeleri.,Fonksiyonel,ChatGPT
+Ölçüm ve Analiz Araçları: Kullanıcıların devre üzerinde ölçüm yapabilmeleri ve analizler gerçekleştirebilmeleri için araçlar sağlanması.,Fonksiyonel,ChatGPT
+Netlist Oluşturma: Kullanıcıların devre şemasındaki bağlantıları netlist dosyasına dönüştürebilmeleri.,Fonksiyonel,ChatGPT
+Otomatik Yerleştirme ve Yol Alma: Kullanıcıların bileşenleri otomatik olarak yerleştirebilmesi ve yolları otomatik olarak oluşturabilmesi.,Fonksiyonel,ChatGPT
+DRC Kontrolü: Kullanıcıların tasarımın üretim için uygunluğunu kontrol edebilmeleri için DRC (Design Rule Check) özelliğinin bulunması.,Fonksiyonel,ChatGPT
+"Kullanıcı ve PCB tasarımı verilerinin güvenliği ve erişilebilirliği için, güçlü bir veritabanı üzerinde saklanmalıdır",Fonksiyonel olmayan,İnsan
+Uygulama elemanlar arası bağlantı uluşturmada hızlı olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama grafik kartı olmayan bilgisayarlarda da çalışabilmesi gerekmektedir,Fonksiyonel olmayan,İnsan
+"Uygulama desktop için windows, macos ve linux işletim sistemlerde sıkıntısız çalışmalıdır",Fonksiyonel olmayan,İnsan
+"Kullanıcılar, uygulamayı verimli kullanabilmeleri için yeterince kaynak olmalıdır",Fonksiyonel olmayan,İnsan
+Kullanıcıların kullanımda karşılarına çıkabilecek tüm sorunları çözebilmeleri adına yeterince kaynak ve destek dokümantasyon bulunabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama işlemciyi en verimli şeklinde kullanmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü tüm elamanlar ve tüm işlemler kolay bir şekilde bulunabilmesi amacıyla tasarlanabilmelidir,Fonksiyonel olmayan,İnsan
+Veritabanı sistemi hızlı ve güvenilir veri erişimi sağlamalı ve uygulamanın gereksinimlerine göre ölçeklenebilir olmalıdır.,Fonksiyonel olmayan,İnsan
+Uygulamaya yeni elemanlar ekleyebilmek için kolay ve düzenli bir süreç olmalıdır,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve akıcı bir şekilde çalışması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve işletim sistemlerinde sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Uygulamanın farklı PCB üretim makineleri ve yazılımlarıyla uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar için detaylı kullanım kılavuzu ve teknik belgeler sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Kullanıcıların tasarımlarını yedekleyebilmeleri ve geri yükleyebilmeleri.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın karmaşık tasarımlar üzerinde de sorunsuz çalışabilmesi.,Fonksiyonel olmayan,ChatGPT
+"Kullanıcı, bir formu doldurarak yeni bir hesap oluşturabilmelidir",Fonksiyonel,İnsan
+"Kullanıcının var olan bir hesap mevcut ise, e-posta adresi ve şifresini kullanarak giriş yapabilmelidir",Fonksiyonel,İnsan
+"Kullanıcının girdiği bir kişisel veri hatalı ise, bir uyarı verilmeli yeniden girilmeli istenmelidir",Fonksiyonel,İnsan
+Kullanıcı yeni bir başvuru isteyince ekleyebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı var olan başvurularını gözlemleyebilir, onları takip edebilmelidir",Fonksiyonel,İnsan
+"Kullanıcı bir yeni bir başvuru eklemek için önce Yeni Başvuru Ekle butonuna basar, ardından karşına çıkan formu başvuru detaylarıyla doldurmalıdır",Fonksiyonel,İnsan
+Kullanıcı başvuru durumu anlık görebilmelidir,Fonksiyonel,İnsan
+"Kullanıcı ayrıca, başvuruya ilişkin belgeleri de uygulamaya yükleyebilmelidir",Fonksiyonel,İnsan
+"Başvuruyu tamamladıktan sonra, uygulama başvuruyu sisteme kaydetmeli ve bir onay mesajı gösterilmelidir",Fonksiyonel,İnsan
+"Kullanıcı, başvuruları görüntülemek, düzenlemek veya silmek için uygulamayı kullanabilmelıdır",Fonksiyonel,İnsan
+Başvuru Oluşturma: Kullanıcıların başvurularını oluşturabilmeleri için bir arayüz sağlanması.,Fonksiyonel,ChatGPT
+"Başvuru Durumu Takibi: Kullanıcıların başvurularının durumunu (beklemede, değerlendirme aşamasında, onaylanmış vb.) takip edebilmeleri.",Fonksiyonel,ChatGPT
+Belge Yükleme: Kullanıcıların başvuruları için gerekli belgeleri yükleyebilmeleri.,Fonksiyonel,ChatGPT
+Raporlama: Kullanıcıların başvurularıyla ilgili raporlar alabilmeleri.,Fonksiyonel,ChatGPT
+Otomatik Bildirimler: Kullanıcıların başvuru durumlarıyla ilgili otomatik bildirimler alabilmeleri.,Fonksiyonel,ChatGPT
+Veri Analizi: Başvurular üzerinde veri analizi yapabilme ve sonuçları görselleştirebilme.,Fonksiyonel,ChatGPT
+Başvuru Değişikliği: Kullanıcıların başvurularında değişiklik yapabilmeleri.,Fonksiyonel,ChatGPT
+Yetkilendirme ve Erişim Kontrolü: Kullanıcıların başvurularıyla ilgili yetkilendirme ve erişim kontrolü yapabilmeleri.,Fonksiyonel,ChatGPT
+İş Akışı Yönetimi: Başvuruların belirli bir iş akışına göre yönetilmesi ve takip edilmesi.,Fonksiyonel,ChatGPT
+Rapor Paylaşımı: Kullanıcıların başvuru raporlarını paylaşabilmesi.,Fonksiyonel,ChatGPT
+Uygulama her saatte başvuru durumunu güncellemesi gerekmektedir,Fonksiyonel olmayan,İnsan
+Uygulamayı hem başvuranlar hem ilgili kurumlar kullanabilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama akıcı ve hızlı bir şekilde çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamanın arayüzü kolay bir şekilde kullanılabilmeli kullanıcıya dost olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama tüm web tarayıcılarda sıkıntısız çalışmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama isteğe bağlı ve daha iyi bir deneyim için desktop ve laptop bilgisayarlara indirilebilmelidir,Fonksiyonel olmayan,İnsan
+Uygulama aynın anda beş bin kişiyi kaldırabilmelidir,Fonksiyonel olmayan,İnsan
+Kullanıcı ve başvuru verileri güçlü bir veri tabanı üzerinde saklanmalıdır,Fonksiyonel olmayan,İnsan
+Uygulamayı verimli bir şekilde kullanılsın diye yeterince dokümantasyon mevcut olmalıdır,Fonksiyonel olmayan,İnsan
+Uygulama Playstore ve Apple Store gibi uygulamalardan indirilebilmelidir,Fonksiyonel olmayan,İnsan
+Güvenlik: Kullanıcı verilerinin güvenliği için uygun güvenlik önlemlerinin alınması.,Fonksiyonel olmayan,ChatGPT
+Performans: Uygulamanın hızlı ve akıcı bir şekilde çalışması.,Fonksiyonel olmayan,ChatGPT
+Kullanılabilirlik: Kullanıcı dostu bir arayüzün oluşturulması ve kolayca erişilebilir olması.,Fonksiyonel olmayan,ChatGPT
+Taşınabilirlik: Uygulamanın farklı cihazlarda ve işletim sistemlerinde sorunsuz çalışması.,Fonksiyonel olmayan,ChatGPT
+Uyumluluk: Uygulamanın farklı veritabanları ve işletim sistemleriyle uyumlu olması.,Fonksiyonel olmayan,ChatGPT
+Test Edilebilirlik: Uygulamanın kolayca test edilebilir olması ve hata ayıklama sürecinin kolay olması.,Fonksiyonel olmayan,ChatGPT
+Bakım: Uygulamanın kolayca güncellenebilir olması ve bakım işlemlerinin sorunsuz yapılabilmesi.,Fonksiyonel olmayan,ChatGPT
+Dökümantasyon: Kullanıcılar için detaylı kullanım kılavuzu ve teknik belgeler sağlanması.,Fonksiyonel olmayan,ChatGPT
+Yedekleme: Kullanıcıların başvuru verilerini düzenli olarak yedekleyebilmeleri.,Fonksiyonel olmayan,ChatGPT
+Ölçeklenebilirlik: Uygulamanın kullanıcı sayısındaki artışa uyum sağlayacak şekilde ölçeklenebilir olması.,Fonksiyonel olmayan,ChatGPT
